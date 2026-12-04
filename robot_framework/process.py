@@ -85,7 +85,7 @@ def process(orchestrator_connection: OrchestratorConnection, queue_element: Queu
     
 
     #Sagsbehandler sættes som det første
-    mailHR = orchestrator_connection.get_constant('balas').value
+    mailHR = orchestrator_connection.get_constant('PersonaleIndsigtMail').value
     try:
         update_case_owner(go_ad_url, go_ad_username, go_ad_password, CaseID, MailAfsender, mailHR, AktNr)
     except Exception as e:
